@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_ld",
+  "source_file": "STAT6250-01_w18-team-8_project1_data_analysis_by_LD.sas",
+  "source_blob_sha": "b0101b0241f4a3723fd1838cd923a0772e07c637",
+  "source_commit": "8b0e6dc7c7964ee791287a25c366c3438fb2476a",
+  "notes": "The three PROC FREQ research questions (injury severity for personal/business airplane flights, top air carriers by accident count, weather condition frequency with the $WeatherConditionFmt label format) run unmodified. The original loads its analytic dataset via an OS-level `X \"cd ...\"` trick plus %include of the data-preparation file, both environment-specific; this bundle inlines the same data-prep logic (see t001_data_prep) directly above so the analysis runs standalone."
+}

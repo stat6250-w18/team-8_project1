@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $WeatherConditionFmt defined (3 ranges).
+NOTE: DATA AviationData_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote AviationData_raw (20 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=AviationData_raw
+
+NOTE: Read 20 rows from AviationData_raw.
+NOTE: Wrote _null_ (20 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA AviationData_analytic_file
+
+
+NOTE: Read 20 rows from AviationData_raw.
+NOTE: Wrote AviationData_analytic_file (20 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=AviationData_analytic_file
+
+NOTE: PROC PRINT completed: 20 observations printed, 11 variables
