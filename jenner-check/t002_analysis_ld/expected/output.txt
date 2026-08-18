@@ -1,0 +1,40 @@
+Research Question: What is the distribution of level of injury as the result of the accidents, when the aircraft category is airplane, and the purpose of the flights are for personal or business use?
+       Rationale: This would help to quickly identify how bad was the accident? How many accidents caused death?
+
+                                                   The FREQ Procedure
+
+                                             Cumulative    Cumulative
+Injury_Severity    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+Fatal(1)                   2     10.00            2        10.00
+Fatal(2)                   1      5.00            3        15.00
+Fatal(3)                   1      5.00            4        20.00
+Fatal(4)                   1      5.00            5        25.00
+Fatal(5)                   1      5.00            6        30.00
+Incident                   3     15.00            9        45.00
+Non-Fatal                 11     55.00           20       100.00
+Research Question: List the top 5 air carriers who have the most number of accidents when the aircraft category is airplane?
+Rationale: Fly safety is the top concern to the customers, this can help the customer to avoid the air companies have the higher number of acccidents.
+
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+Air_Carrier              Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+N/A                             14     70.00           14        70.00
+American Airlines Inc            2     10.00           16        80.00
+Delta Air Lines                  1      5.00           17        85.00
+Delta Air Lines Inc              1      5.00           18        90.00
+Southwest Airlines               1      5.00           19        95.00
+Southwest Airlines Co            1      5.00           20       100.00
+                           Research Question: Is bad weather condition caused more accidents?
+Rationale: Weather condition is an important factor for the flight safety, normally, bad weather increase the risk of the accidents, it that true?
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+Weather_Condition                       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------------------------
+Instrument meteorological conditions            4     20.00            4        20.00
+Unknown                                         3     15.00            7        35.00
+Visual meteorological conditions               13     65.00           20       100.00

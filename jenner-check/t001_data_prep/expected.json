@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T22:35:00Z",
+  "_captured_run_id": "r_8f37bb2fa5814241ac9fd0ecaf3b3ff1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote AviationData_raw (20 rows, 12 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote AviationData_analytic_file (20 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

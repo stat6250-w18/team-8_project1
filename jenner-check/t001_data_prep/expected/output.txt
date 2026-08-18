@@ -1,0 +1,24 @@
+
+  Obs  Event_Date            Location           Country  Injury_Severity  Aircraft_Category       Make       Model  Purpose_of_Flight            Air_Carrier  Weather_Condition  Broad_Phase_of_Flight
+-----  ----------  ------------------  ----------------  ---------------  -----------------  ---------  ----------  -----------------  ---------------------  -----------------  ---------------------
+    1  01/01/1987  San Bernardino, CA  United States     Non-Fatal        Airplane           CESSNA     172         Personal           N/A                    VMC                LANDING
+    2  01/02/1987  Spearfish, SD       United States     Non-Fatal        Airplane           PIPER      PA-32-301T  Personal           N/A                    VMC                CRUISE
+    3  01/03/1987  Paulding, OH        United States     Incident         Airplane           PIPISTREL  VIRUS SW    Business           N/A                    UNK                CRUISE
+    4  01/04/1987  Upper Lake, CA      United States     Non-Fatal        Airplane           AEROPRO    EUROFOX     Personal           N/A                    VMC                TAKEOFF
+    5  01/05/1987  Michigan City, IN   United States     Fatal(2)         Airplane           CESSNA     150L        Personal           N/A                    IMC                MANEUVERING
+    6  01/06/1988  Santa Ana, CA       United States     Non-Fatal        Airplane           BOEING     737         Business           Southwest Airlines Co  VMC                APPROACH
+    7  01/07/1988  Perris, CA          United States     Non-Fatal        Airplane           CESSNA     182         Personal           N/A                    VMC                LANDING
+    8  01/08/1988  Providenciales, TC  Turks and Caicos  Fatal(5)         Airplane           BEECH      BARON       Business           Delta Air Lines Inc    IMC                TAKEOFF
+    9  01/09/1988  Union Mills, NC     United States     Non-Fatal        Airplane           PIPER      PA-28-181   Personal           N/A                    VMC                CRUISE
+   10  01/10/1989  Bartow, FL          United States     Fatal(1)         Airplane           BELL       206         Business           Delta Air Lines        UNK                LANDING
+   11  01/11/1989  Newport, OR         United States     Non-Fatal        Airplane           CESSNA     172         Personal           N/A                    VMC                APPROACH
+   12  01/12/1989  Groveland, FL       United States     Incident         Airplane           PIPER      PA-32-301T  Personal           N/A                    VMC                LANDING
+   13  01/13/1989  Los Angeles, CA     United States     Fatal(3)         Airplane           BOEING     737         Business           American Airlines Inc  IMC                CRUISE
+   14  01/14/1986  Dallas, TX          United States     Non-Fatal        Airplane           CESSNA     172         Personal           N/A                    VMC                TAKEOFF
+   15  01/15/2017  Denver, CO          United States     Fatal(4)         Airplane           PIPER      PA-28-181   Personal           N/A                    IMC                MANEUVERING
+   16  01/16/2017  Atlanta, GA         United States     Non-Fatal        Airplane           BEECH      BARON       Business           Southwest Airlines     VMC                LANDING
+   17  01/17/2014  Seattle, WA         United States     Non-Fatal        Airplane           CESSNA     182         Personal           N/A                    VMC                CRUISE
+   18  01/18/2014  Miami, FL           United States     Fatal(1)         Airplane           BELL       206         Business           American Airlines Inc  UNK                APPROACH
+   19  01/19/1987  Phoenix, AZ         United States     Non-Fatal        Airplane           PIPER      PA-32-301T  Personal           N/A                    VMC                LANDING
+   20  01/20/1988  Chicago, IL         United States     Incident         Airplane           CESSNA     172         Personal           N/A                    VMC                TAKEOFF
+

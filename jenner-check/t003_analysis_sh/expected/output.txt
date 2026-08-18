@@ -1,0 +1,81 @@
+                 Research Question: What are the top five makes of planes that had the most accidents?
+Rationale: This should help identify whether or not there is a particular make of plane that is more prone to accidents.
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+Make         Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+AEROPRO              1      5.00            1         5.00
+BEECH                2     10.00            3        15.00
+BELL                 2     10.00            5        25.00
+BOEING               2     10.00            7        35.00
+CESSNA               7     35.00           14        70.00
+PIPER                5     25.00           19        95.00
+PIPISTREL            1      5.00           20       100.00
+                 Research Question: What are the top five makes of planes that had the most accidents?
+Rationale: This should help identify whether or not there is a particular make of plane that is more prone to accidents.
+
+
+  Obs       Make  COUNT   PERCENT
+-----  ---------  -----  --------
+    1  CESSNA         7   35.0000
+    2  PIPER          5   25.0000
+    3  BEECH          2   10.0000
+    4  BELL           2   10.0000
+    5  BOEING         2   10.0000
+    6  AEROPRO        1    5.0000
+    7  PIPISTREL      1    5.0000
+
+                 Research Question: What is the distribution of accidents during each phase of flight?
+Rationale: This will help determine if there is a phase of flight that may be more prone to error or danger that results in an accident.
+
+                                                   The FREQ Procedure
+
+                                                   Cumulative    Cumulative
+Broad_Phase_of_Flight    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+APPROACH                         3     15.00            3        15.00
+CRUISE                           5     25.00            8        40.00
+LANDING                          6     30.00           14        70.00
+MANEUVERING                      2     10.00           16        80.00
+TAKEOFF                          4     20.00           20       100.00
+                 Research Question: What is the distribution of accidents during each phase of flight?
+Rationale: This will help determine if there is a phase of flight that may be more prone to error or danger that results in an accident.
+
+
+  Obs  Broad_Phase_of_Flight  COUNT   PERCENT
+-----  ---------------------  -----  --------
+    1  LANDING                    6   30.0000
+    2  CRUISE                     5   25.0000
+    3  TAKEOFF                    4   20.0000
+    4  APPROACH                   3   15.0000
+    5  MANEUVERING                2   10.0000
+
+Research Question: What are the top three years that had the greatest amount of accidents and the top three years that had the least amount of accidents?
+                     Rationale: This will help determine if aviation safety is getting any better.
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+Event_Date    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+1986                  1      5.00            1         5.00
+1987                  6     30.00            7        35.00
+1988                  5     25.00           12        60.00
+1989                  4     20.00           16        80.00
+2014                  2     10.00           18        90.00
+2017                  2     10.00           20       100.00
+Research Question: What are the top three years that had the greatest amount of accidents and the top three years that had the least amount of accidents?
+                     Rationale: This will help determine if aviation safety is getting any better.
+
+
+  Obs  Event_Date  COUNT   PERCENT
+-----  ----------  -----  --------
+    1        1987      6   30.0000
+    2        1988      5   25.0000
+    3        1989      4   20.0000
+    4        2014      2   10.0000
+    5        2017      2   10.0000
+    6        1986      1    5.0000
+

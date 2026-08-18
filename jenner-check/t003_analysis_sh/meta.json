@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_sh",
+  "source_file": "STAT6250-01_w18-team-8_project1_data_analysis_by_SH.sas",
+  "source_blob_sha": "b9f422a966115e84689571629e0742f3c6181314",
+  "source_commit": "8b0e6dc7c7964ee791287a25c366c3438fb2476a",
+  "notes": "The three PROC FREQ + PROC SORT (descending) + PROC PRINT research questions (top makes by accident count, phase-of-flight distribution, accident count by year) run unmodified. Same %include/OS-cd substitution as t002 -- data-prep logic inlined above from t001. Mock DATALINES spans several years (1986-2017) so the year-ranking question produces a genuine descending-sort result instead of a single bucket."
+}

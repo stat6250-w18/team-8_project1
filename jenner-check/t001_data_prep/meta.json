@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w18-team-8_project1_data_preparation.sas",
+  "source_blob_sha": "4968ad469d128113ade1688a323bafcbf47529ff",
+  "source_commit": "8b0e6dc7c7964ee791287a25c366c3438fb2476a",
+  "notes": "Builds the analytic dataset (dedup by Event_Id, then keep/retain the 11 analysis columns) used by both analysis files. The original downloads AviationData-edited.xlsx over the wire with PROC HTTP + PROC IMPORT; this bundle substitutes 20 rows of synthetic inline DATALINES with the same column names/types (event id, date, location, injury severity, aircraft category, make/model, purpose of flight, air carrier, weather condition, phase of flight) spanning several years so the PROC FORMAT, PROC SORT NODUPKEY, and the analytic DATA step all run against realistic shaped data. PROC PRINT appended to surface output."
+}
